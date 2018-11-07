@@ -8,7 +8,7 @@ This is our group:
 - Emiliano Tolotti
 - Luca Bentivoglio
 - Simone Ruffini
-- Jhon Hueller
+- Jhonny Hueller
 
 [Heroku](https://knodels.herokuapp.com/)
 
